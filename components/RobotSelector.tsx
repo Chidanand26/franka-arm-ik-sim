@@ -21,8 +21,15 @@ export function RobotSelector({ gizmoStats, isDarkMode }: RobotSelectorProps) {
   return (
     // Changed: left-1/2 -translate-x-1/2 for mobile centering, min-[660px]:left-10 min-[660px]:translate-x-0 for desktop
     <div className="absolute top-10 left-1/2 -translate-x-1/2 min-[660px]:left-10 min-[660px]:translate-x-0 z-20 flex flex-col gap-4">
-      <div className={`glass-panel px-8 py-5 rounded-[2rem] min-w-[240px] shadow-2xl ${panelStyle}`}>
-        <h1 className="text-xl font-bold tracking-tight leading-none text-center">Franka Panda</h1>
+      <div className={`glass-panel px-8 py-5 rounded-[2rem] min-w-[260px] shadow-2xl ${panelStyle}`}>
+        <h1 className="text-base font-bold tracking-tight leading-snug text-center mb-2">Design Spine Project DMSA</h1>
+        <div className={`text-[10px] text-center space-y-0.5 ${isDarkMode ? 'text-slate-400' : 'text-slate-500'}`}>
+          <p><span className="font-semibold">Mentor:</span> Vinod Meti</p>
+          <p><span className="font-semibold">Team:</span> Chidanand Karennavar (027)</p>
+          <p>Shlok Vengurlekar (002) · Pavanashree Kamat (003)</p>
+          <p>Godwin Anthony (022)</p>
+          <p className={`mt-1 font-semibold uppercase tracking-wide text-[9px] ${isDarkMode ? 'text-indigo-400' : 'text-indigo-600'}`}>Dept. of Automation &amp; Robotics</p>
+        </div>
       </div>
       
       {gizmoStats && (

@@ -505,14 +505,15 @@ export function App() {
                 className="relative z-10 flex flex-col min-[660px]:flex-row gap-8 max-w-4xl w-full items-stretch"
              >
                   <div className={`glass-panel p-12 rounded-[3rem] flex-1 flex flex-col justify-center shadow-2xl transition-colors ${isDarkMode ? 'bg-slate-900/70 border-white/10' : 'bg-white/70 border-white/80'}`}>
-                    <h3 className={`text-sm font-bold uppercase tracking-widest mb-4 ${isDarkMode ? 'text-indigo-400' : 'text-indigo-600'}`}>System Overview</h3>
+                    <h3 className={`text-sm font-bold uppercase tracking-widest mb-1 ${isDarkMode ? 'text-indigo-400' : 'text-indigo-600'}`}>Design Spine Project DMSA</h3>
+                    <p className={`text-xs mb-4 ${isDarkMode ? 'text-slate-500' : 'text-slate-400'}`}>Mentor: Vinod Meti &nbsp;|&nbsp; Dept. of Automation &amp; Robotics</p>
                     <p className={`text-sm leading-relaxed mb-6 ${isDarkMode ? 'text-slate-300' : 'text-slate-600'}`}>
-                      This demo showcases spatial reasoning for robotics. Using <strong>Gemini Robotics Embodied Reasoning 1.6</strong>, the system analyzes a 2D image to identify objects and calculate manipulation coordinates.
+                      This simulator showcases AI-driven spatial reasoning for robotic pick-and-place tasks. Using <strong>Gemini Robotics Embodied Reasoning 1.6</strong>, the system analyzes a 2D scene image to identify objects and calculate manipulation coordinates.
                     </p>
                     <ul className={`text-[13px] space-y-3 list-disc list-inside ${isDarkMode ? 'text-slate-400' : 'text-slate-500'}`}>
                         <li>Real-time MuJoCo physics simulation</li>
                         <li>Analytical Inverse Kinematics for Franka Panda</li>
-                        <li>Call Gemini Robotics Embodied Reasoning 1.6 for detection</li>
+                        <li>Gemini Robotics Embodied Reasoning 1.6 for detection</li>
                     </ul>
                   </div>
 
