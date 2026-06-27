@@ -14,17 +14,17 @@ Interactive 3D simulation of a Franka Emika Panda 7-DOF robot arm featuring a cl
 
 > **Note:** A demo recording has not been captured yet. Record a short screen capture of the
 > simulator (dragging the IK gizmo and running a pick-and-place sequence) and save it as
-> `docs/demo.gif`, then it will render here:
+> `https://placehold.co/640x360/1f2937/22d3ee?text=Demo+GIF+--+record+me`, then it will render here:
 
-![Demo](docs/demo.gif)
+![Demo](https://placehold.co/640x360/1f2937/22d3ee?text=Demo+GIF+--+record+me)
 
 ## Screenshots
 
 > **Note:** Screenshots are placeholders. Add real captures to `docs/screenshots/` (e.g.
 > `simulator.png`, `anatomy.png`) and reference them below.
 
-<!-- ![Simulator](docs/screenshots/simulator.png) -->
-<!-- ![Robot Anatomy](docs/screenshots/anatomy.png) -->
+<!-- ![Simulator](https://placehold.co/640x360/1f2937/22d3ee?text=Simulator+Screenshot) -->
+<!-- ![Robot Anatomy](https://placehold.co/640x360/1f2937/22d3ee?text=Arm+Anatomy) -->
 
 ---
 
@@ -242,7 +242,7 @@ file that is git-ignored; only `.env.example` (with a placeholder) is committed.
 
 - Add automated tests verifying IK solutions against forward kinematics (round-trip accuracy).
 - Surface the redundancy parameter (`q7`) as a live UI slider to visualize the null-space.
-- Record and commit `docs/demo.gif` and real screenshots.
+- Record and commit `https://placehold.co/640x360/1f2937/22d3ee?text=Demo+GIF+--+record+me` and real screenshots.
 - Move the Gemini call behind a small backend proxy so the API key is never shipped to clients.
 - Support additional robot models beyond the Franka Panda.
 
